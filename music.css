@@ -1,0 +1,100 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: url('Assets/Images/gradient-bg.jpg');
+    background-repeat: no-repeat;
+    font-family: 'Poppins', sans-serif;
+}
+
+.section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(40, 40, 62);
+    border-radius: 24px;
+}
+
+.music-image {
+    width: auto;
+    height: auto;
+    padding: 18px;
+    border-radius: 24px;
+    overflow: hidden;
+}
+
+.music-image img {
+    border-radius: 14px;
+}
+
+.music-name {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    font-size: 12px;
+    color: white;
+}
+
+.music-time {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    padding: 12px ;
+}
+
+.play-time{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 8px;
+    color: white;
+}
+
+/* .music-progress {
+    display: flex;
+    width: 100%;
+    height: 4px;
+    background-color: white;
+    border-radius: 4px;
+} */
+.progress {
+    width: 100%;
+    height: 4px;
+    cursor: pointer;
+}
+.play-music {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+}
+.play-music button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+.playpause-btn, .playpause-btn img {
+        width: 36px;
+    height: 36px;
+border-radius: 50%;
+    background-color: rgb(233, 75, 233);
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
